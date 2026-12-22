@@ -229,7 +229,10 @@ void pymeshlab::MeshSet::saveProject(const std::string& filename)
 
 void pymeshlab::MeshSet::loadFilterScript(const std::string& filename)
 {
-	filterScript.open(QString::fromStdString(filename));
+	const QString path = QString::fromStdString(filename);
+	if (!filterScript.open(path)) {
+		throw MLException("Failed to load filter script: " + path);
+	}
 }
 
 void pymeshlab::MeshSet::saveFilterScript(const std::string& filename) const

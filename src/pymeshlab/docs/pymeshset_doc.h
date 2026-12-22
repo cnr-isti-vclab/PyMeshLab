@@ -151,7 +151,9 @@ const char* PYMS_APPLY_FILTER =
 	"a list of all the possible filters that can be applied using this function.";
 
 // MeshSet::load_filter_script
-const char* PYMS_LOAD_FILTER_SCRIPT = "Loads from a .mlx file the current filter script.";
+const char* PYMS_LOAD_FILTER_SCRIPT =
+	"Loads the current filter script from a .mlx file. "
+	"Raises PyMeshLabException if the script cannot be loaded.";
 
 // MeshSet::save_filter_script
 const char* PYMS_SAVE_FILTER_SCRIPT = "Saves in a .mlx file the current filter script.";
